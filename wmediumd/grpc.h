@@ -25,13 +25,21 @@
 #define MSG_TYPE_RESPONSE_SIZE (sizeof(struct wmediumd_grpc_response_message) - sizeof(long))
 
 enum wmediumd_grpc_request_data_type {
+    REQUEST_LIST_STATIONS,
+    REQUEST_LOAD_CONFIG,
+    REQUEST_RELOAD_CONFIG,
+    REQUEST_SET_CIVICLOC,
+    REQUEST_SET_LCI,
     REQUEST_SET_POSITION,
     REQUEST_SET_SNR,
+    REQUEST_START_PCAP,
+    REQUEST_STOP_PCAP,
 };
 
 enum wmediumd_grpc_response_data_type {
     RESPONSE_INVALID,
     RESPONSE_ACK,
+    RESPONSE_ACK_LIST_STATIONS,
 };
 
 #pragma pack(push, 1)
